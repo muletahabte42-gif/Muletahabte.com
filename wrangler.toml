@@ -1,0 +1,13 @@
+name = "muleta-habte-education-api"
+main = "worker/index.js"
+compatibility_date = "2026-12-26"
+
+[vars]
+ALLOWED_ORIGIN = "https://muletahabte.com"
+
+# Create a NEW D1 database for this personal education project.
+# Then uncomment and replace database_name and database_id.
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "muleta-habte-education"
+# database_id = "REPLACE_WITH_NEW_DATABASE_ID"
