@@ -2,8 +2,16 @@ name = "muleta-habte-education-api"
 main = "worker/index.js"
 compatibility_date = "2026-12-26"
 
+# Website files. Matching files are served from here; other requests go to the Worker.
+[assets]
+directory = "./public"
+
 [vars]
 ALLOWED_ORIGIN = "https://muletahabte.com"
+
+# Keep Worker logs so errors can be checked in the Cloudflare dashboard.
+[observability]
+enabled = true
 
 # Create a NEW D1 database for this personal education project.
 # Then uncomment and replace database_name and database_id.
